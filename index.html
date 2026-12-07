@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#245b43"><title>クイズ・サンキューピッチの本編で言った／言ってない</title>
+<style>
+*{box-sizing:border-box} :root{--green:#245b43;--cream:#fff9e9;--red:#c94b4b;--ink:#243c32}body{margin:0;background:repeating-linear-gradient(115deg,#e2edcf 0 55px,#d9e8c4 55px 110px);color:var(--ink);font-family:"Hiragino Maru Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.7}main{max-width:650px;margin:auto;padding:20px 16px 40px}header,footer{text-align:center;font-size:13px;font-weight:bold}header{letter-spacing:.12em;color:var(--green);margin-bottom:18px}.panel{background:var(--cream);border:2px solid var(--green);border-radius:26px;padding:clamp(18px,5vw,34px);box-shadow:0 7px 0 #245b4325;text-align:center;position:relative;overflow:hidden}h1{font-size:clamp(24px,6vw,38px);line-height:1.35;margin:14px 0}h2{font-size:25px;line-height:1.4}p{margin:12px 0}.eyebrow{font-size:12px;letter-spacing:.18em;font-weight:900;color:var(--green)}.accent{color:var(--red)}.ball{width:76px;height:76px;margin:8px auto;border:2px solid #d9d0bb;border-radius:50%;background:#fff;position:relative;overflow:hidden;box-shadow:0 4px 0 #e8dfcb;transform:rotate(-25deg)}.ball:before,.ball:after{content:"";position:absolute;width:48px;height:90px;top:-9px;border:3px dashed var(--red);border-radius:50%}.ball:before{left:-32px}.ball:after{right:-32px}button,.button{font:inherit;font-weight:900;cursor:pointer;border:0;border-radius:16px;padding:15px 20px;min-height:54px;display:block;width:100%;text-decoration:none;text-align:center;background:var(--green);color:white;box-shadow:0 4px 0 #163d2c;transition:transform .12s}button:active,.button:active{transform:translateY(3px);box-shadow:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b86a00;outline-offset:4px}button:disabled{cursor:default;opacity:.55;transform:none}.secondary{background:#fff;color:var(--green);border:2px solid var(--green);box-shadow:none;margin-top:14px}.sample{background:#fce7b3;border-radius:10px;padding:8px;font-size:13px;font-weight:bold;margin:16px 0}.scoreboard{background:#193f32;color:white;border:4px solid #b8c89b;border-radius:16px;display:flex;justify-content:space-around;padding:12px;gap:12px}.scoreboard small{display:block;color:#d5e5bd;font-size:12px;letter-spacing:.1em}.scoreboard strong{font-size:26px;font-variant-numeric:tabular-nums}.progress{height:9px;background:#d9e3c9;border-radius:20px;overflow:hidden;margin:14px 0}.progress span{display:block;height:100%;background:#40895e;transition:width .25s}.bases{display:flex;justify-content:center;gap:20px;margin:20px 0}.base{width:17px;height:17px;transform:rotate(45deg);border:2px solid #72936b;background:white;border-radius:3px}.base.on{background:#40895e}.quote{background:white;border:2px dashed #c9d6b7;border-radius:18px;min-height:150px;display:grid;place-items:center;padding:22px 15px;font-size:clamp(21px,5vw,29px);font-weight:900;white-space:pre-wrap;overflow-wrap:anywhere;margin:18px 0}.answers{display:grid;grid-template-columns:1fr 1fr;gap:14px}.answers button{background:white;color:var(--green);border:2px solid var(--green);box-shadow:0 4px 0 #b8cba9;padding:10px 4px}.answers button:last-child{color:var(--red);border-color:var(--red);box-shadow:0 4px 0 #e5b5ad}.symbol{display:block;font-size:54px;line-height:1.1}.answers button.chosen{opacity:1;background:#e4efda}.feedback{text-align:left;border-radius:16px;padding:16px;margin:20px 0;background:#e3efd9;border:2px solid #65976a}.feedback.wrong{background:#fff0e5;border-color:#d69a77}.feedback h2{margin:0 0 8px}.explanation{white-space:pre-wrap;overflow-wrap:anywhere}.result-number{font-size:60px;font-weight:900;line-height:1.2;color:var(--green)}.result-number small{font-size:24px}.share{background:#202020;box-shadow:0 4px 0 #000;margin-top:14px}details{background:#fff9e9;border:1px solid #a5b99a;border-radius:16px;padding:14px 18px;margin-top:24px;font-size:14px}summary{cursor:pointer;font-weight:bold}footer{margin-top:20px;color:#345b43} [hidden]{display:none!important} .pop{animation:pop .35s ease-out}@keyframes pop{0%{transform:scale(.94);opacity:.5}100%{transform:scale(1);opacity:1}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}a{color:var(--green)}
+#quote,#explanation{white-space:pre-wrap} #rank rt{font-size:.48em;letter-spacing:.08em}
+#celebration{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999}
+</style></head><body><main><header>⚾ FAN QUIZ CLUB · 非公式ファン企画</header>
+<section id="home" class="panel"><div class="ball" aria-hidden="true"></div><div class="eyebrow">PLAY BALL!</div><h1>クイズ・サンキューピッチの<br>本編で<span class="accent">言った</span>／<br>言ってない</h1><p>このセリフ、本編で言った？ それとも言ってない？<br>『サンキューピッチ』のセリフを見極める、オタク向け○×クイズ！<br>あなたは何問正解できるかな？</p><p>※コミックスのおまけマンガ・番外編も含みます。</p><p id="notice" class="sample"></p><button id="start">クイズスタート　⚾</button><p><a href="#about" id="aboutLink">当サイトについて</a></p></section>
+<section id="game" class="panel" hidden><div class="scoreboard"><div><small>QUESTION / 問題</small><strong id="count"></strong></div><div><small>SCORE / 正解</small><strong id="score"></strong></div></div><div class="progress" role="progressbar" aria-label="回答済みの割合" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="bar"></span></div><div class="bases" aria-hidden="true"><i class="base"></i><i class="base"></i><i class="base"></i><i class="base"></i></div><div id="questionLabel" class="eyebrow"></div><div id="quote" class="quote" tabindex="-1"></div><div class="answers"><button id="yes"><span class="symbol">○</span>言った</button><button id="no"><span class="symbol">×</span>言ってない</button></div><div id="feedback" class="feedback" hidden aria-live="polite"><h2 id="verdict"></h2><strong id="correct"></strong><p id="explanation" class="explanation"></p><small id="source"></small></div><button id="next" hidden>次の問題へ</button></section>
+<section id="result" class="panel" hidden><div class="ball" aria-hidden="true"></div><div class="eyebrow">GAME SET!</div><h2 tabindex="-1" id="resultHeading">試合終了！</h2><div id="resultNumber" class="result-number"></div><p id="rate"></p><h2 id="rank"></h2><p id="message"></p><p id="resultSample" class="sample" hidden>サンプル問題の結果です。原作知識の評価ではありません。</p><button id="retry">もう一度遊ぶ</button><a id="share" class="button share" target="_blank" rel="noopener noreferrer">𝕏 で結果をシェア</a><button id="back" class="secondary">トップへ戻る</button></section>
+<details id="about"><summary>当サイトについて</summary><p>当サイトは、漫画『サンキューピッチ』のファンによる非公式の二次創作・ファン企画です。</p><p>原作者様、出版社様、その他公式関係者様とは一切関係ありません。</p><p>本編のセリフと、ファンによる二次創作・妄想のセリフを題材にした、非営利の非公式クイズです。</p><p>作品および関連する名称・著作物の権利は、それぞれの権利者に帰属します。</p><p>公式作品・公式企画と誤認されないようご注意ください。</p><p>※本企画は非公式のファン活動であり、公式とは一切関係ありません。</p><p>この説明は、公式企画との誤認を避けるための表示です。著作権者の許諾を得たことや、著作権法上の適法性を保証するものではありません。</p></details><footer>UNOFFICIAL FAN PROJECT</footer></main>
+<script>
+'use strict';
+// ===== 編集箇所 1：公開用問題データ =====
+const QUESTIONS = [
+  {
+    "question": "正ちゃんは俺が守る!!",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 広瀬洋二）",
+    "source": "サンキューピッチ第18話"
+  },
+  {
+    "question": "正ちゃんは可愛いなぁ",
+    "answer": "×",
+    "explanation": "言ってない。実は広瀬は正ちゃんに本編中で「可愛い」と言っていない（正ちゃんを見ながら『生意気な奴ほど可愛いもんさ』とは言っている）。",
+    "source": "なし"
+  },
+  {
+    "question": "脳が破壊されるゥゥゥ!!",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 桐山夫人）",
+    "source": "サンキューピッチ第54話"
+  },
+  {
+    "question": "洋ちゃんに投げていいのは俺だけだ!!",
+    "answer": "×",
+    "explanation": "言ってない。ただし、正ちゃんの幻覚（小学生正ちゃん）が第19話にて「洋ちゃんに投げていいのは僕だけなのにィ!!」とは言っている（※現在の正ちゃんとは一人称が違う）。",
+    "source": "なし"
+  },
+  {
+    "question": "あなたロクな死に方しませんよ",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 露木凛）",
+    "source": "サンキューピッチ第50話"
+  },
+  {
+    "question": "死んでる……",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 久世）\n（※ちなみに、これを言われたのは「正ちゃん カ……カッコよすぎる!!」と倒れた広瀬である）",
+    "source": "サンキューピッチ第46話"
+  },
+  {
+    "question": "お呼びですかお嬢!!",
+    "answer": "×",
+    "explanation": "言ってない。ハマソウ野球部レギュラー（背番号6）の筒井が正ちゃんを『お嬢』と呼んでいるのは事実であるが、実際にそう発言したのは最新58話現在で2話・42話・53話の合計3話のみである。",
+    "source": "なし"
+  },
+  {
+    "question": "これだから桐山先輩は面白いッ!!",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 伊能商人）",
+    "source": "サンキューピッチ第33話"
+  },
+  {
+    "question": "捕手は『女房』といわれるでしょ",
+    "answer": "×",
+    "explanation": "言ってない。ただし、第32話で桐山夫人が「バッテリーはよく夫婦にたとえられますよ」と発言している。",
+    "source": "なし"
+  },
+  {
+    "question": "俺は真澄にいつも感謝してんだよ",
+    "answer": "○",
+    "explanation": "コミックスおまけマンガで言った（発言者: 轟大愚※LINEメッセージで言った）",
+    "source": "サンキューピッチ コミック第4巻 おまけマンガ"
+  },
+  {
+    "question": "嫌だァァァァ!! 別れたくない!!",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 桐山夫人）",
+    "source": "第47話"
+  },
+  {
+    "question": "官報見るのが楽しみだぜ!!",
+    "answer": "○",
+    "explanation": "コミックスおまけマンガで言った（発言者: 作中のアニメ『焼肉ファイターハツモト』より、主人公ハツモト）",
+    "source": "サンキューピッチ コミック第7巻 おまけマンガ"
+  },
+  {
+    "question": "そんな外道がいるのか!? これ高校野球だぞ!?",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 泉惣介）",
+    "source": "サンキューピッチ第36話"
+  },
+  {
+    "question": "近年はSNSの発達により国家間の情報戦が激化　\n防衛省も警戒している",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 小堀へいた）",
+    "source": "第47話"
+  },
+  {
+    "question": "轟はそんなこと言わないッ!!",
+    "answer": "×",
+    "explanation": "言ってない。「轟を返せェ!!」「本物は謝らねェェ!!」「頼むよ轟 また俺たちを見下して笑ってくれよ……」は言った。",
+    "source": "なし"
+  },
+  {
+    "question": "俺も背が高いほうですが桐山先輩の隣だと小さく見えるでしょ",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 伊能商人）",
+    "source": "サンキューピッチ第58話"
+  },
+  {
+    "question": "体内をアルコール消毒するだけだぜッ!!",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 阿川先生の脳内にいる悪魔）",
+    "source": "第32話"
+  },
+  {
+    "question": "なんだあいつ……？ おもしれー女",
+    "answer": "×",
+    "explanation": "言ってない。ただし、コミック第3巻おまけマンガにて轟が、通学路で突然蹴りかかってきた謎の覆面女に対して「あんな女初めてだぜ おもしれーじゃん」と発言している。",
+    "source": "なし"
+  },
+  {
+    "question": "桐山先輩…… なんて退屈しない人なんだ……!!",
+    "answer": "○",
+    "explanation": "本編で言った（発言者: 伊能商人）",
+    "source": "サンキューピッチ第54話"
+  },
+  {
+    "question": "僕も何でもは知らないよ",
+    "answer": "×",
+    "explanation": "言ってない。でも小堀は世界から戦争をなくす方法を知っているらしい（コミックス第3巻 番外編2より）。そのため、いずれ言いそうなセリフではある。",
+    "source": "なし"
+  }
+];
+// ===== 編集箇所 2：公開URL（空欄なら現在の公開ページ） =====
+const SITE_URL = '';
+// ===== 編集箇所 3：称号（上から順に判定、min は正答率 0〜1） =====
+const RANKS = [
+  {
+    "min": 1,
+    "title": "素晴らしい!!",
+    "ruby": "マーベラス",
+    "message": "あなたの認知は歪んでいません❗️ 胸を張って進んでください‼️😁"
+  },
+  {
+    "min": 0.6,
+    "title": "食べごろだ……！",
+    "message": "機は熟しました。ホームラン王まであと少し❗️"
+  },
+  {
+    "min": 0.2,
+    "title": "情報戦に踊らされていませんか？",
+    "message": "ジジを引かないように要注意❗️"
+  },
+  {
+    "min": 0,
+    "title": "インターネッツ見すぎ‼️",
+    "message": "認知が歪んでますね〜（※これも本編で言ってないセリフ）"
+  }
+];
+const $=id=>document.getElementById(id);
+const valid=q=>q&&typeof q.question==='string'&&q.question.trim()&&['○','×'].includes(q.answer)&&typeof q.explanation==='string';
+const real=Array.isArray(QUESTIONS)?QUESTIONS.filter(valid):[];
+const demo=false; const PLAY_COUNT=10; let data=[];
+let index=0,score=0,locked=false;
+$('notice').textContent=real.length?`全${real.length}問からランダムに${Math.min(PLAY_COUNT,real.length)}問出題！`:'有効な問題がありません。';
+if(Array.isArray(QUESTIONS)&&QUESTIONS.length!==real.length)$('notice').textContent+=' ／ 無効な問題データは除外しました。';
+function screen(id){stopCelebration();for(const s of ['home','game','result'])$(s).hidden=s!==id;window.scrollTo(0,0);}
+function progress(done){const p=Math.round(done/data.length*100);$('bar').style.width=p+'%';document.querySelector('.progress').setAttribute('aria-valuenow',p);document.querySelectorAll('.base').forEach((b,i)=>b.classList.toggle('on',done/data.length>=(i+1)/4));}
+function render(){locked=false;const q=data[index];$('count').textContent=`${index+1} / ${data.length}`;$('score').textContent=score;$('questionLabel').textContent=demo?'サンプル問題 · 原作とは無関係':'このセリフ、本編で言った？';$('quote').textContent=demo?q.question:'「'+q.question+'」';$('yes').lastChild.textContent=demo?'正しい':'言った';$('no').lastChild.textContent=demo?'誤り':'言ってない';for(const id of ['yes','no']){$(id).disabled=false;$(id).classList.remove('chosen');}$('feedback').hidden=true;$('next').hidden=true;progress(index);$('quote').focus({preventScroll:true});}
+$('start').disabled=!real.length;
+function draw(pool){const a=pool.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a.slice(0,PLAY_COUNT);}
+function start(){if(!real.length)return;data=draw(real);index=0;score=0;screen('game');render();}
+function answer(value){if(locked)return;locked=true;const q=data[index],ok=value===q.answer;if(ok)score++;$('score').textContent=score;for(const id of ['yes','no'])$(id).disabled=true;$(value==='○'?'yes':'no').classList.add('chosen');$('feedback').className='feedback pop'+(ok?'':' wrong');$('verdict').textContent=ok?'⚾ ナイス！ 正解！':'惜しい！ 不正解';$('correct').textContent='正解：'+q.answer+' '+(demo?(q.answer==='○'?'正しい':'誤り'):(q.answer==='○'?'言った（おまけマンガ等を含む）':'言ってない'));$('explanation').textContent=q.explanation;$('source').textContent=typeof q.source==='string'&&q.source.trim()?'出典：'+q.source:'';$('feedback').hidden=false;$('next').textContent=index===data.length-1?'結果を見る':'次の問題へ';$('next').hidden=false;progress(index+1);}
+
+let celebrationFrame=0;
+function stopCelebration(){cancelAnimationFrame(celebrationFrame);document.getElementById('celebration')?.remove();}
+function celebrate(){
+ stopCelebration();if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const canvas=document.createElement('canvas');canvas.id='celebration';canvas.setAttribute('aria-hidden','true');document.body.append(canvas);
+ const w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio||1,2);canvas.width=w*d;canvas.height=h*d;const ctx=canvas.getContext('2d');if(!ctx){canvas.remove();return;}ctx.scale(d,d);
+ const colors=['#e94c57','#38a169','#f6c744','#ef83b4','#67c9ed'];
+ const pieces=Array.from({length:100},(_,i)=>{const side=i%2?1:-1;return {x:side===1?0:w,y:h*.68,vx:side*(100+Math.random()*w*.65),vy:-h*(.45+Math.random()*.55),r:Math.random()*6.28,spin:(Math.random()-.5)*12,size:5+Math.random()*7,color:colors[i%5],delay:Math.random()*.18};});
+ const start=performance.now();function frame(now){const t=(now-start)/1000;ctx.clearRect(0,0,w,h);for(const p of pieces){const a=t-p.delay;if(a<0)continue;ctx.save();ctx.globalAlpha=Math.max(0,Math.min(1,(3-t)*2));ctx.translate(p.x+p.vx*a,p.y+p.vy*a+ h*.48*a*a);ctx.rotate(p.r+p.spin*a);ctx.fillStyle=p.color;ctx.fillRect(-p.size/2,-p.size/3,p.size,p.size*.65);ctx.restore();}if(t<3)celebrationFrame=requestAnimationFrame(frame);else stopCelebration();}celebrationFrame=requestAnimationFrame(frame);
+}
+
+function finish(){screen('result');const ratio=score/data.length;const rank=RANKS.find(r=>ratio>=r.min)||RANKS[RANKS.length-1];$('resultNumber').textContent=`${score}問正解`;$('rate').textContent=`全${data.length}問中 ／ 正答率 ${Math.round(ratio*100)}％`;$('rank').textContent=rank.title;if(rank.ruby){const ruby=document.createElement('ruby');ruby.append(rank.title);const rt=document.createElement('rt');rt.textContent=rank.ruby;ruby.append(rt);$('rank').replaceChildren(ruby);}$('message').textContent=demo?'サンプル問題を最後まで回答しました。':rank.message;$('resultSample').hidden=!demo;const url=SITE_URL||(/^https?:$/.test(location.protocol)?location.href.split('#')[0].split('?')[0]:'');const text=`『クイズ・サンキューピッチの本編で言った／言ってない』に挑戦！\n${demo?'（サンプル問題）\n':''}${score}問正解／全${data.length}問でした！\nあなたも挑戦してみてね！`;const params=new URLSearchParams({text});if(url)params.set('url',url);$('share').href='https://twitter.com/intent/tweet?'+params.toString();$('resultHeading').focus({preventScroll:true});if(data.length===10&&score===10)celebrate();}
+$('start').onclick=start;$('retry').onclick=start;$('back').onclick=()=>screen('home');$('yes').onclick=()=>answer('○');$('no').onclick=()=>answer('×');$('next').onclick=()=>{if(!locked)return;if(index+1===data.length)finish();else{index++;render();window.scrollTo(0,0);}};$('aboutLink').onclick=()=>{$('about').open=true;};
+</script></body></html>
